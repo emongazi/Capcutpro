@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <title>CapCut Pro | মাত্র ১০০ টাকা</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background:#f5f6fa;
+            color:#333;
+        }
+
+        .hero{
+            background:linear-gradient(135deg,#ff004f,#ff8c00);
+            color:#fff;
+            text-align:center;
+            padding:60px 20px;
+        }
+
+        .hero h1{
+            font-size:32px;
+            margin-bottom:10px;
+        }
+
+        .hero p{
+            font-size:18px;
+            margin-bottom:20px;
+        }
+
+        .btn{
+            display:inline-block;
+            background:#fff;
+            color:#ff004f;
+            padding:12px 25px;
+            text-decoration:none;
+            border-radius:30px;
+            font-weight:bold;
+        }
+
+        .features{
+            max-width:1100px;
+            margin:auto;
+            padding:40px 15px;
+        }
+
+        .features h2{
+            text-align:center;
+            margin-bottom:30px;
+        }
+
+        .card{
+            background:#fff;
+            padding:20px;
+            margin-bottom:15px;
+            border-radius:10px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.08);
+        }
+
+        .card h3{
+            margin-bottom:8px;
+            font-size:20px;
+        }
+
+        .price{
+            background:#222;
+            color:#fff;
+            text-align:center;
+            padding:50px 20px;
+        }
+
+        .amount{
+            font-size:40px;
+            color:#00ffcc;
+            margin:15px 0;
+            font-weight:bold;
+        }
+
+        .form-section{
+            background:linear-gradient(135deg,#25D366,#128C7E);
+            padding:40px 15px;
+            display:flex;
+            justify-content:center;
+        }
+
+        .container{
+            background:#fff;
+            width:100%;
+            max-width:360px;
+            padding:25px;
+            border-radius:12px;
+            box-shadow:0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .container h2{
+            text-align:center;
+            color:#25D366;
+            margin-bottom:20px;
+        }
+
+        input{
+            width:100%;
+            padding:12px;
+            margin-bottom:12px;
+            font-size:16px;
+            border:1px solid #ccc;
+            border-radius:6px;
+        }
+
+        button{
+            width:100%;
+            padding:12px;
+            font-size:18px;
+            background:#25D366;
+            color:#fff;
+            border:none;
+            border-radius:6px;
+            cursor:pointer;
+        }
+
+        footer{
+            background:#111;
+            color:#aaa;
+            text-align:center;
+            padding:15px;
+            font-size:14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<section class="hero">
+    <h1>মাত্র ১০০ টাকায় CapCut Pro 🎬🔥</h1>
+    <p>Premium Features • No Watermark • All Android Support</p>
+    <a href="#order" class="btn">এখনই কিনুন</a>
+</section>
+
+<section class="features">
+    <h2>🔥 CapCut Pro Features</h2>
+
+    <div class="card"><h3>🎬 Pro Effects & Transitions</h3><p>শত শত প্রিমিয়াম ইফেক্ট ও ট্রানজিশন।</p></div>
+    <div class="card"><h3>❌ No Watermark</h3><p>ভিডিওতে কোনো ওয়াটারমার্ক নেই।</p></div>
+    <div class="card"><h3>🔥 Premium Templates</h3><p>Reels ও Shorts এর জন্য ট্রেন্ডিং টেমপ্লেট।</p></div>
+    <div class="card"><h3>✍️ Advanced Text & Fonts</h3><p>প্রিমিয়াম ফন্ট ও এনিমেটেড টেক্সট।</p></div>
+    <div class="card"><h3>📽️ HD / 4K Export</h3><p>1080p, 2K, 4K কোয়ালিটি।</p></div>
+    <div class="card"><h3>🤖 AI Features</h3><p>AI Background Remove, Auto Caption।</p></div>
+    <div class="card"><h3>📱 Android Support</h3><p>সব Android মোবাইলে কাজ করবে। ❌ iPhone না।</p></div>
+</section>
+
+<section class="price">
+    <h2>💰 দাম</h2>
+    <div class="amount">মাত্র ১০০ টাকা</div>
+    <p>হোম ইউজ ও কন্টেন্ট ক্রিয়েটরদের জন্য পারফেক্ট</p>
+</section>
+
+<section class="form-section" id="order">
+    <div class="container">
+        <h2>Email Order Form</h2>
+        <form onsubmit="sendEmail(); return false;">
+            <input type="text" id="name" placeholder="আপনার নাম" required>
+            <input type="tel" id="mobile" placeholder="মোবাইল নাম্বার" required>
+            <input type="email" id="email" placeholder="Email Address" required>
+            <button type="submit">Submit Order</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    © 2026 CapCut Pro Reseller | Email: emongazi0001@gmail.com
+</footer>
+
+<!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+(function(){
+    emailjs.init("vgg63tQ8cVUbuFlJe");
+})();
+</script>
+
+<script>
+function sendEmail(){
+    var params = {
+        from_name: document.getElementById("name").value,
+        mobile_number: document.getElementById("mobile").value,
+        from_email: document.getElementById("email").value
+    };
+
+    emailjs.send("service_x7ab123", "template_neybva5", params)
+    .then(function(){
+        alert("✅ আপনার অর্ডার সফলভাবে পাঠানো হয়েছে!");
+        document.querySelector("form").reset();
+    }, function(error){
+        alert("❌ সমস্যা হয়েছে, আবার চেষ্টা করুন");
+        console.log(error);
+    });
+}
+</script>
+
+</body>
+</html>
